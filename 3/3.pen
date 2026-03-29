@@ -1,0 +1,2137 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "gjKQF",
+      "x": 0,
+      "y": 0,
+      "name": "Prague Coffee Shop",
+      "width": 1440,
+      "fill": "$bg-primary",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "YT2JE",
+          "name": "Hero Section",
+          "width": "fill_container",
+          "height": 900,
+          "fill": "$bg-primary",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "MzBGd",
+              "name": "Navigation",
+              "width": "fill_container",
+              "height": 80,
+              "padding": [
+                0,
+                60
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "N3gAh",
+                  "name": "logo",
+                  "fill": "$text-primary",
+                  "content": "KAVÁRNA ČERNÁ",
+                  "fontFamily": "Sora",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.5
+                },
+                {
+                  "type": "frame",
+                  "id": "53iPv",
+                  "name": "navLinks",
+                  "gap": 40,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "3OUa8",
+                      "name": "link1",
+                      "fill": "$text-secondary",
+                      "content": "ABOUT",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "0dm9t",
+                      "name": "link2",
+                      "fill": "$text-secondary",
+                      "content": "MENU",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "9u2yo",
+                      "name": "link3",
+                      "fill": "$text-secondary",
+                      "content": "GALLERY",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "ubuOD",
+                      "name": "link4",
+                      "fill": "$text-secondary",
+                      "content": "VISIT US",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JI8iN",
+                  "name": "reserveBtn",
+                  "fill": "$accent",
+                  "cornerRadius": 4,
+                  "padding": [
+                    12,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IRjuo",
+                      "name": "reserveText",
+                      "fill": "$bg-primary",
+                      "content": "RESERVE A TABLE",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nLYF2",
+              "name": "Hero Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": [
+                {
+                  "type": "image",
+                  "enabled": true,
+                  "url": "__generated__",
+                  "mode": "fill"
+                },
+                {
+                  "type": "gradient",
+                  "gradientType": "linear",
+                  "enabled": true,
+                  "rotation": 0,
+                  "size": {
+                    "height": 1
+                  },
+                  "colors": [
+                    {
+                      "color": "#0C0C0CDD",
+                      "position": 0
+                    },
+                    {
+                      "color": "#0C0C0C99",
+                      "position": 0.4
+                    },
+                    {
+                      "color": "#0C0C0CCC",
+                      "position": 1
+                    }
+                  ]
+                }
+              ],
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                0,
+                120
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "pyest",
+                  "name": "accentLine",
+                  "fill": "$accent",
+                  "width": 60,
+                  "height": 3
+                },
+                {
+                  "type": "text",
+                  "id": "FeLgK",
+                  "name": "headline",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": 900,
+                  "content": "WHERE PRAGUE MEETS\nEXCEPTIONAL COFFEE",
+                  "lineHeight": 1.05,
+                  "textAlign": "center",
+                  "fontFamily": "Sora",
+                  "fontSize": 64,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.5
+                },
+                {
+                  "type": "text",
+                  "id": "vg3CK",
+                  "name": "subline",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Artisan roasts, old-world charm. Since 2012 in the heart of Malá Strana.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 20
+                },
+                {
+                  "type": "frame",
+                  "id": "b6oKa",
+                  "name": "ctaRow",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Nyzws",
+                      "name": "ctaFilled",
+                      "fill": "$accent",
+                      "cornerRadius": 4,
+                      "padding": [
+                        18,
+                        40
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W1EcK",
+                          "name": "ctaFilledText",
+                          "fill": "$bg-primary",
+                          "content": "EXPLORE OUR MENU",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iJrKw",
+                      "name": "ctaOutline",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "$accent"
+                      },
+                      "padding": [
+                        18,
+                        40
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KBBMW",
+                          "name": "ctaOutlineText",
+                          "fill": "$text-primary",
+                          "content": "OUR STORY",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bwA7B",
+              "name": "Scroll Indicator",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                0,
+                0,
+                32,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "AdhyA",
+                  "name": "scrollLine",
+                  "fill": "$text-muted",
+                  "width": 1.5,
+                  "height": 32
+                },
+                {
+                  "type": "text",
+                  "id": "pU4gm",
+                  "name": "scrollText",
+                  "fill": "$text-muted",
+                  "content": "SCROLL",
+                  "fontFamily": "Inter",
+                  "fontSize": 9,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "i4tq8",
+          "name": "About Section",
+          "width": "fill_container",
+          "fill": "$bg-card",
+          "gap": 60,
+          "padding": [
+            80,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "sSYFj",
+              "name": "Cafe Image",
+              "clip": true,
+              "width": "fill_container",
+              "height": 560,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1773978545250.png",
+                "mode": "fill"
+              },
+              "cornerRadius": 12
+            },
+            {
+              "type": "frame",
+              "id": "hclIR",
+              "name": "Story Content",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KzYoe",
+                  "name": "labelGroup",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "tYwNH",
+                      "name": "accentLine",
+                      "fill": "$accent",
+                      "width": 24,
+                      "height": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "xjB3S",
+                      "name": "label",
+                      "fill": "$accent",
+                      "content": "OUR STORY",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "KIHxO",
+                  "name": "headline",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "ROOTED IN PRAGUE, INSPIRED BY THE WORLD",
+                  "lineHeight": 1,
+                  "fontFamily": "Sora",
+                  "fontSize": 38,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.5
+                },
+                {
+                  "type": "text",
+                  "id": "SxRTk",
+                  "name": "body",
+                  "fill": "$cream",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "In the winding cobblestone streets of Malá Strana, two friends found a home for their shared obsession. Jan and Markéta had spent years traveling — from the highlands of Ethiopia to the volcanic slopes of Guatemala, from tiny Tokyo kissaten to bustling Melbourne laneways — studying the craft, the culture, and the soul of coffee.\n\nThey returned to Prague with a vision: a place where world-class specialty coffee meets the timeless character of their beloved city. KAVÁRNA ČERNÁ was born — a space where every cup tells a story of origin, craftsmanship, and connection.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                },
+                {
+                  "type": "frame",
+                  "id": "VIVHy",
+                  "name": "sigGroup",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "6Ch1f",
+                      "name": "sigLine",
+                      "fill": "$accent",
+                      "width": 40,
+                      "height": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "uJ5TQ",
+                      "name": "sigText",
+                      "fill": "$text-secondary",
+                      "content": "Jan & Markéta, Founders",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "fontStyle": "italic"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H1T1e",
+                  "name": "stats",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "0WGvA",
+                      "name": "card1",
+                      "width": "fill_container",
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gvEcb",
+                          "name": "val1",
+                          "fill": "$accent",
+                          "content": "12+",
+                          "fontFamily": "Sora",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "3rlYF",
+                          "name": "lbl1",
+                          "fill": "$text-muted",
+                          "content": "YEARS",
+                          "fontFamily": "Inter",
+                          "fontSize": 9,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qrTaW",
+                      "name": "card2",
+                      "width": "fill_container",
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3Svjg",
+                          "name": "val2",
+                          "fill": "$accent",
+                          "content": "27",
+                          "fontFamily": "Sora",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ypz8Q",
+                          "name": "lbl2",
+                          "fill": "$text-muted",
+                          "content": "ORIGIN COUNTRIES",
+                          "fontFamily": "Inter",
+                          "fontSize": 9,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "x2efb",
+                      "name": "card3",
+                      "width": "fill_container",
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nQ8vV",
+                          "name": "val3",
+                          "fill": "$accent",
+                          "content": "100%",
+                          "fontFamily": "Sora",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R2evN",
+                          "name": "lbl3",
+                          "fill": "$text-muted",
+                          "content": "SPECIALTY GRADE",
+                          "fontFamily": "Inter",
+                          "fontSize": 9,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tUlZ1",
+          "name": "Menu Section",
+          "width": "fill_container",
+          "fill": "$bg-primary",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "nxfzo",
+              "name": "accentLine",
+              "fill": "$accent",
+              "width": 48,
+              "height": 2
+            },
+            {
+              "type": "frame",
+              "id": "DpVa4",
+              "name": "headerGroup",
+              "layout": "vertical",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dTRbf",
+                  "name": "sectionLabel",
+                  "fill": "$text-muted",
+                  "content": "THE MENU",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "qOYZc",
+                  "name": "headline",
+                  "fill": "$text-primary",
+                  "content": "SIGNATURE CREATIONS",
+                  "fontFamily": "Sora",
+                  "fontSize": 38,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OJmyB",
+              "name": "Cards Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VrX7x",
+                  "name": "Card Prague Espresso",
+                  "clip": true,
+                  "width": "fill_container",
+                  "fill": "$bg-elevated",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border-default"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TrwVO",
+                      "name": "img1",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1773979274753.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yX0Di",
+                      "name": "card1Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        16,
+                        20,
+                        20,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jjhdu",
+                          "name": "card1Name",
+                          "fill": "$text-primary",
+                          "content": "Prague Espresso",
+                          "fontFamily": "Sora",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "VllvB",
+                          "name": "card1Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Rich, bold double shot pulled from locally roasted Czech beans with a thick crema.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        },
+                        {
+                          "type": "text",
+                          "id": "FKMTX",
+                          "name": "card1Price",
+                          "fill": "$accent",
+                          "content": "95 CZK",
+                          "fontFamily": "Sora",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "N7054",
+                  "name": "Card Vltava Cold Brew",
+                  "clip": true,
+                  "width": "fill_container",
+                  "fill": "$bg-elevated",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border-default"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "57uMz",
+                      "name": "img2",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1773979283911.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FFoIX",
+                      "name": "card2Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        16,
+                        20,
+                        20,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vBybR",
+                          "name": "card2Name",
+                          "fill": "$text-primary",
+                          "content": "Vltava Cold Brew",
+                          "fontFamily": "Sora",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "y7mIV",
+                          "name": "card2Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Slow-steeped for 18 hours, served over hand-cut ice with a smooth, clean finish.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        },
+                        {
+                          "type": "text",
+                          "id": "4mLKv",
+                          "name": "card2Price",
+                          "fill": "$accent",
+                          "content": "115 CZK",
+                          "fontFamily": "Sora",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MIsEq",
+                  "name": "Card Bohemian Latte",
+                  "clip": true,
+                  "width": "fill_container",
+                  "fill": "$bg-elevated",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border-default"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "7Ijjj",
+                      "name": "img3",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1773979329643.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M9zTy",
+                      "name": "card3Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        16,
+                        20,
+                        20,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "X5KVU",
+                          "name": "card3Name",
+                          "fill": "$text-primary",
+                          "content": "Bohemian Latte",
+                          "fontFamily": "Sora",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "9MqZe",
+                          "name": "card3Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Velvety steamed milk poured over espresso, crowned with intricate latte art.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        },
+                        {
+                          "type": "text",
+                          "id": "tT7XQ",
+                          "name": "card3Price",
+                          "fill": "$accent",
+                          "content": "105 CZK",
+                          "fontFamily": "Sora",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "joIni",
+                  "name": "Card Charles Bridge Mocha",
+                  "clip": true,
+                  "width": "fill_container",
+                  "fill": "$bg-elevated",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border-default"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Gr8Gu",
+                      "name": "img4",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1773979341885.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OnDz4",
+                      "name": "card4Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        16,
+                        20,
+                        20,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "7fRne",
+                          "name": "card4Name",
+                          "fill": "$text-primary",
+                          "content": "Charles Bridge Mocha",
+                          "fontFamily": "Sora",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "yrIFK",
+                          "name": "card4Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Espresso blended with Belgian dark chocolate and steamed milk, a Prague classic.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        },
+                        {
+                          "type": "text",
+                          "id": "fqHMn",
+                          "name": "card4Price",
+                          "fill": "$accent",
+                          "content": "125 CZK",
+                          "fontFamily": "Sora",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZDHjf",
+              "name": "btnWrap",
+              "fill": "#00000000",
+              "cornerRadius": 8,
+              "stroke": {
+                "thickness": 2,
+                "fill": "$accent"
+              },
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xmy9n",
+                  "name": "btnText",
+                  "fill": "$accent",
+                  "content": "VIEW FULL MENU",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "BZMlK",
+          "name": "Gallery Section",
+          "width": "fill_container",
+          "fill": "$bg-card",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "SYaQp",
+              "name": "headerGroup",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "beQUJ",
+                  "name": "accentLine",
+                  "fill": "$accent",
+                  "width": 24,
+                  "height": 2
+                },
+                {
+                  "type": "text",
+                  "id": "kFnqJ",
+                  "name": "sectionLabel",
+                  "fill": "$text-muted",
+                  "content": "THE SPACE",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "5eu7T",
+                  "name": "sectionHeadline",
+                  "fill": "$text-primary",
+                  "content": "STEP INSIDE",
+                  "lineHeight": 1,
+                  "fontFamily": "Sora",
+                  "fontSize": 38,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.5
+                },
+                {
+                  "type": "text",
+                  "id": "4Ppcl",
+                  "name": "sectionSubtitle",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "Where historic Prague architecture meets modern coffee culture",
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SoZPI",
+              "name": "grid",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CDNDH",
+                  "name": "leftCol",
+                  "width": 720,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9xjVT",
+                      "name": "Café Interior",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 420,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1773979716383.png",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$border-strong"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kJrah",
+                      "name": "bottomRow",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "j1VwY",
+                          "name": "Coffee Beans",
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 200,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1773979872692.png",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border-strong"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FU6dD",
+                          "name": "Pastries",
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 200,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1773979901810.png",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border-strong"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1WogJ",
+                  "name": "rightCol",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KZHPo",
+                      "name": "Barista Latte Art",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 310,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1773979806062.png",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$border-strong"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1a5HM",
+                      "name": "Prague Rooftops",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 310,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1773979836000.png",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$border-strong"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SU4rc",
+              "name": "followGroup",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "aHmXW",
+                  "name": "followText",
+                  "fill": "$text-secondary",
+                  "content": "FOLLOW US @KAVARNACERNA",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "rectangle",
+                  "id": "7EAxR",
+                  "name": "followLine",
+                  "fill": "$accent",
+                  "width": 200,
+                  "height": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9RuYK",
+          "name": "Testimonials Section",
+          "width": "fill_container",
+          "fill": "$bg-primary",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "w6Ai2",
+              "name": "header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "oVnje",
+                  "name": "accentLine",
+                  "fill": "$accent",
+                  "width": 40,
+                  "height": 2
+                },
+                {
+                  "type": "text",
+                  "id": "7yCmF",
+                  "name": "label",
+                  "fill": "$accent",
+                  "content": "WHAT THEY SAY",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "fpuIc",
+                  "name": "headline",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "LOVED BY LOCALS & TRAVELERS",
+                  "lineHeight": 1,
+                  "fontFamily": "Sora",
+                  "fontSize": 38,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rxmTm",
+              "name": "cardsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pZYMv",
+                  "name": "card1",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dNlGn",
+                      "name": "quote1",
+                      "fill": "$accent",
+                      "content": "“",
+                      "lineHeight": 0.8,
+                      "fontFamily": "Sora",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CQ3NU",
+                      "name": "review1",
+                      "fill": "$cream",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "The best coffee in Prague, hands down. Their single-origin pour-over changed everything I thought I knew about Czech café culture.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6WGFG",
+                      "name": "stars1",
+                      "fill": "$accent",
+                      "content": "★★★★★",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Bq0EB",
+                      "name": "info1",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3eyDU",
+                          "name": "name1",
+                          "fill": "$text-primary",
+                          "content": "MARTIN NOVÁK",
+                          "fontFamily": "Sora",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qqvha",
+                          "name": "detail1",
+                          "fill": "$text-muted",
+                          "content": "Local Regular",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5EV2F",
+                  "name": "card2",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Wd6Nd",
+                      "name": "quote2",
+                      "fill": "$accent",
+                      "content": "“",
+                      "lineHeight": 0.8,
+                      "fontFamily": "Sora",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FbrPL",
+                      "name": "review2",
+                      "fill": "$cream",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "A hidden gem tucked away from the tourist crowds. The atmosphere is intimate, the baristas are passionate, and every cup tells a story.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bWDY8",
+                      "name": "stars2",
+                      "fill": "$accent",
+                      "content": "★★★★★",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MVktH",
+                      "name": "info2",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IDhAn",
+                          "name": "name2",
+                          "fill": "$text-primary",
+                          "content": "SARAH MITCHELL",
+                          "fontFamily": "Sora",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "K3OSL",
+                          "name": "detail2",
+                          "fill": "$text-muted",
+                          "content": "TripAdvisor Review",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TKhgj",
+                  "name": "card3",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fIUtD",
+                      "name": "quote3",
+                      "fill": "$accent",
+                      "content": "“",
+                      "lineHeight": 0.8,
+                      "fontFamily": "Sora",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "4mWYr",
+                      "name": "review3",
+                      "fill": "$cream",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "I have traveled to over 40 countries and this is easily one of the most memorable coffee experiences. The roasting is an art form here.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ajh9R",
+                      "name": "stars3",
+                      "fill": "$accent",
+                      "content": "★★★★★",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8rtVs",
+                      "name": "info3",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "1Us9b",
+                          "name": "name3",
+                          "fill": "$text-primary",
+                          "content": "JAMES CHEN",
+                          "fontFamily": "Sora",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gNLHS",
+                          "name": "detail3",
+                          "fill": "$text-muted",
+                          "content": "Travelers' Choice Winner",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "InUTe",
+              "name": "trustBar",
+              "width": "fill_container",
+              "gap": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CfwLT",
+                  "name": "trust1",
+                  "fill": "$text-secondary",
+                  "content": "RATED 4.9 ON GOOGLE",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "u2BQR",
+                  "name": "dot1",
+                  "fill": "$accent",
+                  "content": "●",
+                  "fontFamily": "Inter",
+                  "fontSize": 6,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "hMLh2",
+                  "name": "trust2",
+                  "fill": "$text-secondary",
+                  "content": "TOP 10 CAFÉS IN PRAGUE — TIMEOUT",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "vfy4e",
+                  "name": "dot2",
+                  "fill": "$accent",
+                  "content": "●",
+                  "fontFamily": "Inter",
+                  "fontSize": 6,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "QTBNi",
+                  "name": "trust3",
+                  "fill": "$text-secondary",
+                  "content": "TRAVELERS’ CHOICE 2024 — TRIPADVISOR",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "n62U2",
+          "name": "Footer Section",
+          "width": "fill_container",
+          "fill": "#111008",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "5PKT9",
+              "name": "Footer CTA Bar",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#1A1510",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0C0C0C",
+                    "position": 1
+                  }
+                ]
+              },
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                64,
+                120
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e3wMC",
+                  "name": "ctaAccent",
+                  "width": 48,
+                  "height": 2,
+                  "fill": "$accent"
+                },
+                {
+                  "type": "text",
+                  "id": "DIvm1",
+                  "name": "ctaHeadline",
+                  "fill": "$text-primary",
+                  "content": "READY FOR YOUR NEXT CUP?",
+                  "textAlign": "center",
+                  "fontFamily": "Sora",
+                  "fontSize": 42,
+                  "fontWeight": "bold",
+                  "letterSpacing": -1.5
+                },
+                {
+                  "type": "text",
+                  "id": "f9c0G",
+                  "name": "ctaSub",
+                  "fill": "$text-secondary",
+                  "content": "Reserve a table or simply walk in — we're always brewing.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "rZlOl",
+                  "name": "ctaBtnRow",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "H4Ea1",
+                      "name": "ctaBtn1",
+                      "fill": "$accent",
+                      "cornerRadius": 4,
+                      "padding": [
+                        16,
+                        40
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Zz67G",
+                          "name": "ctaBtn1Text",
+                          "fill": "#FFFFFF",
+                          "content": "RESERVE A TABLE",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "siAA9",
+                      "name": "ctaBtn2",
+                      "fill": "#00000000",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$accent"
+                      },
+                      "padding": [
+                        16,
+                        40
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NnVQU",
+                          "name": "ctaBtn2Text",
+                          "fill": "$accent",
+                          "content": "GET DIRECTIONS",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PuCSS",
+              "name": "divider",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "$border-default"
+            },
+            {
+              "type": "frame",
+              "id": "hy4wv",
+              "name": "Footer Main",
+              "width": "fill_container",
+              "gap": 60,
+              "padding": [
+                60,
+                120
+              ],
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "8ubf6",
+                  "name": "brandCol",
+                  "width": 320,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gYJe3",
+                      "name": "logo",
+                      "fill": "$text-primary",
+                      "content": "KAVÁRNA\nČERNÁ",
+                      "lineHeight": 1,
+                      "fontFamily": "Sora",
+                      "fontSize": 28,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1
+                    },
+                    {
+                      "type": "text",
+                      "id": "AxqPr",
+                      "name": "brandDesc",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": 280,
+                      "content": "Artisan coffee in the heart of Prague's Malá Strana. Specialty beans, old-world charm, unforgettable cups.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VObv0",
+                      "name": "socialRow",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "KeEkh",
+                          "name": "ig",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "instagram",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-secondary"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "NpRUb",
+                          "name": "fb",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "facebook",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-secondary"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "WsCq6",
+                          "name": "tw",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "twitter",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-secondary"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qLFXX",
+                  "name": "navCol",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CCk9v",
+                      "name": "navLabel",
+                      "fill": "$accent",
+                      "content": "NAVIGATE",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "UjdHV",
+                      "name": "nav1",
+                      "fill": "$text-secondary",
+                      "content": "About Us",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6mHGs",
+                      "name": "nav2",
+                      "fill": "$text-secondary",
+                      "content": "Our Menu",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "0DKAt",
+                      "name": "nav3",
+                      "fill": "$text-secondary",
+                      "content": "Gallery",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YP08m",
+                      "name": "nav4",
+                      "fill": "$text-secondary",
+                      "content": "Events",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nV6tC",
+                      "name": "nav5",
+                      "fill": "$text-secondary",
+                      "content": "Careers",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "69ySd",
+                  "name": "hoursCol",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lEjBc",
+                      "name": "hoursLabel",
+                      "fill": "$accent",
+                      "content": "HOURS",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "OJSYq",
+                      "name": "h1",
+                      "fill": "$text-secondary",
+                      "content": "Mon — Fri: 7:00 — 21:00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Igj3s",
+                      "name": "h2",
+                      "fill": "$text-secondary",
+                      "content": "Saturday: 8:00 — 22:00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DtiyW",
+                      "name": "h3",
+                      "fill": "$text-secondary",
+                      "content": "Sunday: 9:00 — 20:00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4ntUv",
+                  "name": "contactCol",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A5qqr",
+                      "name": "contactLabel",
+                      "fill": "$accent",
+                      "content": "VISIT US",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "1D1wi",
+                      "name": "addr1",
+                      "fill": "$text-secondary",
+                      "content": "Mostecká 12",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yep4t",
+                      "name": "addr2",
+                      "fill": "$text-secondary",
+                      "content": "118 00 Malá Strana",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oArXf",
+                      "name": "addr3",
+                      "fill": "$text-secondary",
+                      "content": "Prague, Czech Republic",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hLIKv",
+                      "name": "spacer1",
+                      "width": 1,
+                      "height": 4
+                    },
+                    {
+                      "type": "text",
+                      "id": "AQwwf",
+                      "name": "phone",
+                      "fill": "$text-primary",
+                      "content": "+420 257 123 456",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sf0Gs",
+                      "name": "email",
+                      "fill": "$accent",
+                      "content": "hello@kavarnacerna.cz",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tRC8w",
+              "name": "divider2",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "$border-default"
+            },
+            {
+              "type": "frame",
+              "id": "1tTi5",
+              "name": "Copyright Bar",
+              "width": "fill_container",
+              "padding": [
+                24,
+                120
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SFEfS",
+                  "name": "copyright",
+                  "fill": "$text-muted",
+                  "content": "© 2024 Kavárna Černá. All rights reserved.",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "FaLG0",
+                  "name": "legalRow",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CwHkp",
+                      "name": "legal1",
+                      "fill": "$text-muted",
+                      "content": "Privacy Policy",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hGlfK",
+                      "name": "legalDot",
+                      "fill": "$text-muted",
+                      "content": "·",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oTaPR",
+                      "name": "legal2",
+                      "fill": "$text-muted",
+                      "content": "Terms of Service",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bRtDr",
+                      "name": "legalDot2",
+                      "fill": "$text-muted",
+                      "content": "·",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TNwZ3",
+                      "name": "legal3",
+                      "fill": "$text-muted",
+                      "content": "Cookie Settings",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "8x4TI",
+                  "name": "madeWith",
+                  "fill": "$text-muted",
+                  "content": "Made with love in Prague",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent": {
+      "type": "color",
+      "value": "#C8702A"
+    },
+    "accent-dark": {
+      "type": "color",
+      "value": "#8B4D1A"
+    },
+    "accent-light": {
+      "type": "color",
+      "value": "#D4894A"
+    },
+    "bg-card": {
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    "bg-elevated": {
+      "type": "color",
+      "value": "#242424"
+    },
+    "bg-primary": {
+      "type": "color",
+      "value": "#0C0C0C"
+    },
+    "border-default": {
+      "type": "color",
+      "value": "#2A2420"
+    },
+    "border-strong": {
+      "type": "color",
+      "value": "#3D332B"
+    },
+    "cream": {
+      "type": "color",
+      "value": "#F5E6D3"
+    },
+    "success": {
+      "type": "color",
+      "value": "#5A8F5A"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#6B5B50"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#FAF3EB"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#A89080"
+    }
+  }
+}
